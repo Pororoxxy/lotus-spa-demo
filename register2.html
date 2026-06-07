@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style2.css">
+    <script defer src="script2.js"></script>
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <img src="droplogo.png" alt="drop logo">
+            <h2>1ST AID</h2>
+        </div>
+        <a href="index2.html" class="btn">Back to home</a>
+    </header>
+
+    <main class="register-page">
+        <div class="register-card">
+            <h2>Blood Donor Registration</h2>
+
+            <form id="registerform">
+                <label for="">fullname</label>
+                <input type="text" name="fullname" id="fullname" required>
+
+                <label for="">Age</label>
+                <input type="number" name="age" id="age" required>
+
+                <label for="">Gender</label>
+                <div class="gender">
+                    <input type="radio" id="gender" name="gender" value="Male"><span>Male</span>
+                    <input type="radio" id="gender" name="gender" value="Female"><span>Female</span>
+                </div>
+
+                <label for="">Blood Type</label>
+                <select name="blood" id="blood">
+                    <option value="none">Select</option>
+                    <option value="A">A</option>
+                    <option value="B">B</option>
+                </select>
+
+                <label for=""> Phone Number</label>
+                <input type="number" name="phonenum" id="phonenum" required>
+
+                <div class="terms">
+                    <input type="checkbox" id="terms" name="terms">
+                    <span>I agree to the <strong>Terms and Conditions</strong></span>
+
+                </div>
+
+                <button type="submit" class="submit-btn">Submit</button>
+            </form>
+
+
+        </div>
+
+    </main>
+    
+</body>
+</html>

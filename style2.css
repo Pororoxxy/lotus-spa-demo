@@ -1,0 +1,89 @@
+body{
+    margin: 0;
+    background-color: white;
+    text-align: center;
+}
+
+.navbar{
+    padding: 60px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: black;
+}
+.logo img{
+    width: 40px;
+    height: 40px;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+}
+.logo h2{
+    font-size: 25px;
+}
+
+.btn{
+    padding: 15px;
+    background: red;
+    border-radius: 6px;
+    text-decoration: none;
+    color: white;
+}
+
+.hero {
+  padding: 100px 30px;
+  background: linear-gradient(to bottom, red, white);
+}
+
+.hero h1 {
+  font-size: 35px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.hero p {
+  font-size: 15px;
+  color: blue;
+  max-width: 600px;
+  margin: auto;
+  margin-bottom: 20px;
+}
+
+.highlight {
+  color: yellow;
+  font-weight: bold;
+}
+
+.stats{
+    display: flex;
+    justify-content: space-around;
+}
+
+.hover-image-container{
+  position: relative;
+  width: 400px;
+  height: 250px;
+  margin: 25px auto;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.hover-img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.5s ease;
+}
+
+.hover-top{
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+}
+
+.hover-image-container:hover .hover-top{
+  opacity: 1;
+}
